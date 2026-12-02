@@ -1,20 +1,58 @@
 <idea-plugin>
     <id>HbuilderXSoftGreenTheme</id>
     <name>HbuilderX Soft Green Theme</name>
-    <version>1.4</version>
+    <version>2.0.7</version>
     <vendor email="1394205959@qq.com" url="https://github.com/zxywftr">unixy</vendor>
 
     <description><![CDATA[
-      A soft green theme derived from HbuilderX for jetbrains IDEs.
+      A soft green theme derived from HbuilderX for JetBrains IDEs.<br/>
+      Version 2.0 is color-mapped from the Trae / VS Code "HBuilderX Soft Green Light" theme,
+      covering both the IDE UI and the editor color scheme.
     ]]></description>
 
     <change-notes><![CDATA[
-      Initial release of the theme.
-    ]]>
-    </change-notes>
+      <b>2.0.7</b>
+      <ul>
+        <li>Completion popup selection now uses the editor selection green, so the current item stands out from the popup background.</li>
+      </ul>
+      <b>2.0.6</b>
+      <ul>
+        <li>Java visibility colors no longer replace annotation green and type orange after resolve.</li>
+      </ul>
+      <b>2.0.5</b>
+      <ul>
+        <li>Java classes, interfaces, enums, records and type uses are orange, matching Trae.</li>
+        <li>Annotations stay green.</li>
+        <li>Java fields use the same green as Trae variables.</li>
+      </ul>
+      <b>2.0.4</b>
+      <ul>
+        <li>Unresolved annotations and imports now use the theme green instead of the default dark text color.</li>
+      </ul>
+      <b>2.0.3</b>
+      <ul>
+        <li>Java class, interface, enum and type references now use the same green as Trae's Java rendering.</li>
+      </ul>
+      <b>2.0.2</b>
+      <ul>
+        <li>Unresolved annotations now keep the annotation green color and only show a red wavy underline.</li>
+      </ul>
+      <b>2.0.1</b>
+      <ul>
+        <li>Renamed the bundled editor scheme to avoid conflicts with previously imported schemes.</li>
+        <li>Java/Kotlin annotations now use the same green as the Javadoc @author tag.</li>
+      </ul>
+      <b>2.0.0</b>
+      <ul>
+        <li>Rebuilt the UI palette from the Trae "HBuilderX Soft Green Light" theme.</li>
+        <li>Bundled and activated the editor color scheme via editorScheme.</li>
+        <li>Reworked syntax colors for Java, Kotlin, JavaScript/TypeScript, HTML, CSS, JSON, YAML, Markdown, SQL and Python.</li>
+        <li>Fixed invalid color values and removed Solarized leftovers.</li>
+      </ul>
+    ]]></change-notes>
 
     <!-- please see https://plugins.jetbrains.com/docs/intellij/build-number-ranges.html for description -->
-    <idea-version since-build="173.0"/>
+    <idea-version since-build="251"/>
 
     <!-- please see https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html
          on how to target different products -->
